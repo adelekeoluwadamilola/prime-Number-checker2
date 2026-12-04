@@ -25,5 +25,5 @@ int main() {
         cout << num << " is Not a Prime Number";
     }
 
-    return 0;
+   return 0;
 }
